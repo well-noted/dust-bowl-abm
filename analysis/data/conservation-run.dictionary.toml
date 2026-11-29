@@ -1,0 +1,7 @@
+file = "conservation-run/*"
+title = "One recorded run of the model, 1930 to 1939, with soil conservation and shelterbelts on"
+description = "A recording of the model's 120 months: per month, the families still farming, the dust storm days, the month's name and rain (steps.json); the land use of each of the 2,304 patches each month (land-kind.txt, 121 frames of 48 by 48 values: 0 prairie grass, 1 plowed wheat field, 2 field going back to grass, 3 abandoned land, 4 where a family that left had its house); and the settings (recording.json)."
+source = "Made by running the model in NetLogo 7.0.4, random-seed 1935, soil-conservation? and shelterbelts? on, every other setting at its default"
+license = "GPL-3.0-or-later (model output, Copyright 2026 Thomas Tuoti); the input data are public domain"
+made_by = "the landscape export of the model, as recorded in recording.json"
+error = "None: saved model output, not measured or digitized. The same seed gives the same numbers on every run."

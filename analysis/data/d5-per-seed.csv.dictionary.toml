@@ -1,0 +1,42 @@
+description = "The Dust Bowl dual file on the native engine at the eight D5 settings from the defaults of 2026-11-15 (Dodge City's wind of 1935, soil drying at 0.0162), seeds 11 to 40, 120 months, with the generator's next three draws after each run: the README's D5 table (RESULTS-D5.md)."
+source = "tools/d5_native.rs, run by tools/run_native.sh's steps on the build VM (a copy of the example in the test's own folder; set show-wind? false set end-with-period? true SETTING random-seed SEED setup, then 120 go), 2026-11-15."
+retrieved = "2026-11-15"
+format = "csv"
+license = "Made by this repository's own runs of Thomas Tuoti's Dust Bowl model on Morton County (examples/dustbowl-real-place, held back from the public tree); same terms as the model."
+
+error = "None: saved model output, not measured or digitized. The same seed gives the same numbers on every run."
+[columns]
+variant = "the D5 setting from the new defaults: base, storm-1.5, storm-2.5, drying-printed (soil drying 0.00162), 2017 (Dodge City's wind of 2017), dust-10, 1920s, conservation (tools/d5_netlogo.py's names)"
+seed = "the random seed: random-seed SEED, then setup, then 120 go"
+homesteads = "families left at the end (count homesteads)"
+departures = "families that left (departures)"
+storm_days = "dust storm days in the decade (storms-total)"
+soil_out_patches = "soil-out, as the model reports it"
+eroded_kg = "soil the wind took, kg over the decade for the whole window (item 1 of wind-account)"
+suspended_kg = "of it, into the air as dust, kg (item 2)"
+deposited_kg = "of it, laid down again on the window, kg (item 3)"
+left_kg = "of it, carried out of the window along the ground, kg (item 4)"
+capped_kg = "item 5 of wind-account, kg"
+balance_kg = "wind-balance: the account's rounding residue, kg"
+mean_topsoil = "mean topsoil of all patches (1 is the original topsoil)"
+mean_topsoil_plowed = "mean topsoil of the patches that are not grass"
+worn_out_patches = "patches with topsoil below 0.5"
+built_up_patches = "patches with topsoil above 1.05"
+fields = "patches in field use"
+abandoned = "patches abandoned"
+start_homesteads = "initial-number-homesteads (79)"
+next_draw_1 = "after the metrics above: random-float 1, the generator's next draw"
+next_draw_2 = "random-float 1, the draw after"
+next_draw_3 = "random 1000000, the draw after that"
+units_note = "to get kg/m2 divide the kg columns by the window's area, 48 x 48 x 402.336^2 m2"
+
+[derived]
+by = "tools/d5_native.rs (numbers as Rust prints an f64: the shortest text that reads back to the same bits)"
+rows = 240
+output_sha256 = "8bd0a4ce92f7c6f6e144c8ce357bb00d01ad6f428970224d5bbd80852d47d6b1"
+verified_by = "Seeds 11 to 13 of every setting equal d5-netlogo-seeds.csv in all 20 columns (480 of 480 values, tools/d5_table.py)."
+
+[[derived.sources]]
+file = "examples/dustbowl-real-place/Dust-Bowl-real-place-native.nlogox"
+note = "run at commit 76f2152b; later commits change only its Info tab or nothing in it, outside the model stamp"
+sha256 = "537ba9fe5404bf866cd82f981b70a2003d5c747485da9294fc31304d517883ac"

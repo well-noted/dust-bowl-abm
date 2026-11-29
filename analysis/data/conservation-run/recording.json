@@ -1,0 +1,37 @@
+{
+  "counts": [
+    {
+      "label": "farm families still on the land",
+      "part": 70.0,
+      "whole": 79.0
+    }
+  ],
+  "format": 1,
+  "frames": [
+    "frames/steps.json",
+    "frames/turtles.json",
+    "frames/land-kind.txt",
+    "frames/tint-0.txt"
+  ],
+  "grids": [
+    "grids/land-kind.asc",
+    "grids/tint-0.asc"
+  ],
+  "label": "The same ten years with soil conservation",
+  "model": "Dust-Bowl-real-place-native.nlogox",
+  "model_sha256": "a53cef78d245de81a4605a98df23ecf40acd70de4a0da536ce5656fe40fc42ac",
+  "note": "Made by `logos landscape export ... --recording`; a test regenerates it and fails if the model or this file changed.",
+  "seed": 1935,
+  "set": {
+    "end-with-period?": true,
+    "shelterbelts?": true,
+    "soil-conservation?": true
+  },
+  "settings": {
+    "end-with-period?": true,
+    "shelterbelts?": true,
+    "soil-conservation?": true
+  },
+  "stamp": 2,
+  "steps": 120
+}
