@@ -11,7 +11,7 @@ Version v1.0.1 · GPL v3 or later · Thomas Tuoti
 </tr>
 </table>
 
-*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*
+<sup>*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*</sup>
 
 ## What it is
 
@@ -19,13 +19,13 @@ The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the 
 
 [![A windmill in blowing dust, a frame from the 1936 film Dust Storm. Click to open the video.](info/dust-storm-1936-windmill.png)](info/dust-storm-1936.mp4)
 
-*The real thing, for comparison: [Dust Storm (1936)](info/dust-storm-1936.mp4), 2 minutes 22 seconds, 9.3 MB, in this folder's `info/`. It is an excerpt from The Plow That Broke the Plains, directed by Pare Lorentz; Internet Archive item [CEP526](https://archive.org/details/CEP526), public domain according to the archive's metadata. GitHub shows the link, not a player: click the picture to open the video. The Info tab in the Logos app plays it; NetLogo's shows a frame.*
+<sup>*The real thing, for comparison: [Dust Storm (1936)](info/dust-storm-1936.mp4), 2 minutes 22 seconds, 9.3 MB, in this folder's `info/`. It is an excerpt from The Plow That Broke the Plains, directed by Pare Lorentz; Internet Archive item [CEP526](https://archive.org/details/CEP526), public domain according to the archive's metadata. GitHub shows the link, not a player: click the picture to open the video. The Info tab in the Logos app plays it; NetLogo's shows a frame.*</sup>
 
 The land, its soils, and the farms' numbers come from the records. The wind takes soil from the plowed fields and lays it down downwind, and families that can no longer carry their debt leave. One tick is a month; one patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side. The Info tab says what is real, what is drawn, and what is assumed.
 
 ![One month, step by step: the model's go procedure drawn as a flowchart from its code.](info/dust-bowl-one-month-flowchart.png)
 
-*One month, step by step: the model's go procedure drawn as a flowchart from its code. Settings: model defaults (the flowchart is the same for any seed).*
+<sup>*One month, step by step: the model's go procedure drawn as a flowchart from its code. Settings: model defaults (the flowchart is the same for any seed).*</sup>
 
 ## What it found
 
@@ -39,15 +39,15 @@ The Info reports one run in detail (the section "What was found"):
 
 ![The map at the start and at the end of one run: 79 white houses at month 0; at month 120 the houses of the families that left are gone, their land dark gray and their house sites near black.](info/families-leave.png)
 
-*Month 0 (left) and month 120 (right) of one run, in NetLogo's own view: random-seed 1935, every other setting at its default. Rendered by NetLogo 7.0.4.*
+<sup>*Month 0 (left) and month 120 (right) of one run, in NetLogo's own view: random-seed 1935, every other setting at its default. Rendered by NetLogo 7.0.4.*</sup>
 
 ![Two maps of the window at month 120 side by side: this run with the model's default settings, and a run with soil conservation and shelterbelts on.](info/without-and-with-conservation.png)
 
-*Month 120 of two NetLogo runs, both `random-seed 1935`, every setting at its default, `show-wind?` off (it only draws). Left: `soil-conservation?` and `shelterbelts?` off. Right: the same with both on. The two differ in those two switches only. In both runs 70 of the 79 families are still farming at the end. Drawn with matplotlib from the land grids of two runs in NetLogo 7.0.4.*
+<sup>*Month 120 of two NetLogo runs, both `random-seed 1935`, every setting at its default, `show-wind?` off (it only draws). Left: `soil-conservation?` and `shelterbelts?` off. Right: the same with both on. The two differ in those two switches only. In both runs 70 of the 79 families are still farming at the end. Drawn with matplotlib from the land grids of two runs in NetLogo 7.0.4.*</sup>
 
-![Two line charts over the years 1930 to 1940, one line for each of the seven behavior paradigms with a light band for the spread of the 30 seeds. Top: families remaining over the 79 at the start, falling slowly; black markers show the farms' 1.21 in 1935 and 0.85 in 1940, Morton County's population ratio of 0.53 in 1940 and the neighboring counties' mean of 0.73 with their range. Bottom: field patches over the number at the start, with markers for the census cropland ratios 1.36 and 1.54 (filled) and for cropland harvested alone, 0.54 and 0.59 (hollow).](info/paradigms-vs-record.png)
+![Two line charts over the years 1930 to 1940, one line for each of the seven behavior paradigms with a light band for the spread of the 30 seeds. Top: families remaining over the 79 at the start, falling slowly; black markers show the farms' 1.21 in 1935 and 0.85 in 1940, Morton County's population ratio of 0.53 in 1940, and the neighboring counties' mean of 0.73 with their range. Bottom: field patches over the number at the start, with markers for the census cropland ratios 1.36 and 1.54 (filled) and for cropland harvested alone, 0.54 and 0.59 (hollow).](info/paradigms-vs-record.png)
 
-*Each paradigm's families and field patches over the 120 months, as ratios to month 0 (January 1930), from the 30 seeds of the experiment (1001 to 1030, default settings). The line is the mean of the seeds and the band runs from their 10th to their 90th percentile. The black markers are the census records: diamonds at the 1935 and 1940 censuses (month 60 and month 120) for farms (top) and for cropland harvested plus crop failure plus idle or fallow land (bottom, filled; cropland harvested alone is hollow); the black square is Morton County's population in 1940 over 1930, and the gray point with its bar is the mean and range of the seven neighboring counties. Drawn from the saved runs with matplotlib.*
+<sup>*Each paradigm's families and field patches over the 120 months, as ratios to month 0 (January 1930), from the 30 seeds of the experiment (1001 to 1030, default settings). The line is the mean of the seeds and the band runs from their 10th to their 90th percentile. The black markers are the census records: diamonds at the 1935 and 1940 censuses (month 60 and month 120) for farms (top) and for cropland harvested plus crop failure plus idle or fallow land (bottom, filled; cropland harvested alone is hollow); the black square is Morton County's population in 1940 over 1930, and the gray point with its bar is the mean and range of the seven neighboring counties. Drawn from the saved runs with matplotlib.*</sup>
 
 ## Run it
 
@@ -57,7 +57,7 @@ Open the file, press `setup` (the county's land and soils are read and 79 farm f
 
 ![The Morton County window over ten years: six frames, month 0 to month 120, from a run of this model. Native grass is green, plowed wheat gold, fields going back to grass pale green, abandoned bare soil dark gray, and the patches where a family that left had its house near black.](info/ten-years.gif)
 
-*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96, and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
+<sup>*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96, and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*</sup>
 
 The model reads its data from `data/` (the place, the wind, and the rain) and `dustbowl-data/` (weather by month, wheat prices and yields, interest rates, the Dodge City dust log, and the Kansas census), relative to the model file. Keep those folders beside it.
 
@@ -73,11 +73,11 @@ Settings to try first:
 
 ![The land at month 0 (January 1930), month 60 (December 1934), and month 120 (December 1939), drawn as a 3D view colored by land use.](info/dust-bowl-3d-over-time.png)
 
-*The land at month 0 (January 1930), month 60 (December 1934), and month 120 (December 1939): random-seed 1935, every other setting at its default, 3D view colored by land use. Rendered by Logos modeling software.*
+<sup>*The land at month 0 (January 1930), month 60 (December 1934), and month 120 (December 1939): random-seed 1935, every other setting at its default, 3D view colored by land use. Rendered by Logos modeling software.*</sup>
 
 ![A month with dust storms (December 1934, 8 days; the amber haze is on) beside a month without (August 1931).](info/dust-bowl-3d-storm-haze.png)
 
-*A month with dust storms (December 1934, 8 days; the amber haze is on) beside a month without (August 1931): random-seed 1935, every other setting at its default. Rendered by Logos modeling software.*
+<sup>*A month with dust storms (December 1934, 8 days; the amber haze is on) beside a month without (August 1931): random-seed 1935, every other setting at its default. Rendered by Logos modeling software.*</sup>
 
 ## Analysis notebook
 

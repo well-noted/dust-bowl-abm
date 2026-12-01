@@ -1551,11 +1551,11 @@ How many farms, how big, and how much debt a family bears before it leaves: lowe
   </widgets>
   <info><![CDATA[# Dust Bowl on a real place: Morton County, Kansas
 
-Wheat farm families on the High Plains in the 1930s: drought, dust storms, debt and the New Deal programs, on a real 12-mile square of Morton County, in the southwest corner of Kansas. The land, its soils and the farms' numbers come from the records. The wind takes soil from the plowed fields and lays it down downwind, and families that can no longer carry their debt leave.
+Wheat farm families on the High Plains in the 1930s: drought, dust storms, debt, and the New Deal programs, on a real 12-mile square of Morton County, in the southwest corner of Kansas. The land, its soils, and the farms' numbers come from the records. The wind takes soil from the plowed fields and lays it down downwind, and families that can no longer carry their debt leave.
 
 ## What is it?
 
-The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the Dust Bowl. The model asks what the wind took from the plowed land of the High Plains in those years, where it went, and how that, with drought, wheat prices, debt and the New Deal programs, drove families to hold on, plow more, conserve or leave.
+The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the Dust Bowl. The model asks what the wind took from the plowed land of the High Plains in those years, where it went, and how that -- with drought, wheat prices, debt, and the New Deal programs -- drove families to hold on, plow more, conserve, or leave.
 
 One tick is a month. One patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side.
 
@@ -1574,7 +1574,7 @@ One tick is a month. One patch is a quarter of a quarter section of the Public L
 
 2. Press `go`. The months run from January 1930; the run stops at December 1939 (`end-with-period?`).
 
-3. Watch the map turn brown in the dry years, and the **Topsoil**, **Land use** and **Homesteads** plots.
+3. Watch the map turn brown in the dry years, and the **Topsoil**, **Land use**, and **Homesteads** plots.
 
 The notes on the Interface say what each group of settings does. The settings are colored by meaning:
 
@@ -1685,7 +1685,7 @@ Across the seven behavior paradigms, run with 30 matched seeds each, the mean nu
 
 ![The Morton County window over ten years: six frames, month 0 to month 120, from a run of this model. Native grass is green, plowed wheat gold, fields going back to grass pale green, abandoned bare soil dark gray, and the patches where a family that left had its house near black.](file:info/ten-years.gif)
 
-*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96 and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
+*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96, and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
 
 ![Two maps of the window at month 120 side by side: this run with the model's default settings, and a run with soil conservation and shelterbelts on. The legend is the same as above. Drawn with matplotlib from the land grids of two runs in NetLogo 7.0.4.](file:info/without-and-with-conservation.png)
 
@@ -1711,17 +1711,17 @@ Across the seven behavior paradigms, run with 30 matched seeds each, the mean nu
 
 ## What is real
 
-- **The land.** A 12-mile square of Morton County: townships 32 and 33 south, ranges 41 and 42 west of the sixth principal meridian, north of the Cimarron River around Richfield. A section is 4 by 4 patches and a quarter section 2 by 2. The survey is not quite square, so the patches are 38.6 to 40.5 real acres (`data/morton-plss.csv` names each patch's township, range, section and quarter).
+- **The land.** A 12-mile square of Morton County: townships 32 and 33 south, ranges 41 and 42 west of the sixth principal meridian, north of the Cimarron River around Richfield. A section is 4 by 4 patches and a quarter section 2 by 2. The survey is not quite square, so the patches are 38.6 to 40.5 real acres (`data/morton-plss.csv` names each patch's township, range, section, and quarter).
 
 - **Elevation**, from the U.S. Geological Survey's 3D Elevation Program: 998 to 1,089 m.
 
-- **The soils**, from the Natural Resources Conservation Service's soil survey: for each patch the main soil at its middle, with its wind erodibility group and index, its land capability class, and the texture, organic matter, carbonate, depth and density of its surface horizon and of the horizon below. The commonest are Wagonbed, Richfield, Atchison and Ulysses.
+- **The soils**, from the Natural Resources Conservation Service's soil survey: for each patch the main soil at its middle, with its wind erodibility group and index, its land capability class, and the texture, organic matter, carbonate, depth, and density of its surface horizon and of the horizon below. The commonest are Wagonbed, Richfield, Atchison, and Ulysses.
 
 - **The county's farms**, from the Censuses of Agriculture of 1930, 1935 and 1940: 393 farms in 1930, 475 in 1935, and 334 in 1940; land and buildings worth $21.85 an acre in 1930 and $8.10 in 1940; in 1934 more cropland failed (99,936 acres) than was harvested (75,877).
 
 - **The days with rain** in each month at Elkhart, the weather station in the county, 1900 to 1939.
 
-Each file in `data/` has a `.dictionary.toml` beside it with its source, the day it was fetched and its license. All of it is the work of U.S. government agencies and in the public domain.
+Each file in `data/` has a `.dictionary.toml` beside it with its source, the day it was fetched, and its license. All of it is the work of U.S. government agencies and in the public domain.
 
 ## Assumptions
 
@@ -1737,13 +1737,13 @@ What the records do not give, the model fills in:
 
 The wind's work is the **Revised Wind Erosion Equation** (RWEQ: Fryrear and others 1998; equations as in Fryrear, Chen and Lester 2001), written from the papers.
 
-For each patch RWEQ gives the most soil the wind can carry over it and how quickly the wind fills, from the month's wind, rain and warmth, and from the patch's soil (its erodible fraction and crust, from texture), its cover (grass and wheat protect it), its ridges (listing) and its shelter (shelterbelts).
+For each patch RWEQ gives the most soil the wind can carry over it and how quickly the wind fills, from the month's wind, rain, and warmth, and from the patch's soil (its erodible fraction and crust, from texture), its cover (grass and wheat protect it), its ridges (listing) and its shelter (shelterbelts).
 
 In symbols, for one patch and a period of at most 15 days. The most soil the wind can carry over a meter of width comes from the product of five factors:
 
 ![latex: x = \mathrm{WF}\cdot \mathrm{EF}\cdot \mathrm{SCF}\cdot K^{\prime}\cdot \mathrm{COG}](file:info/eq-rweq-x.png)
 
-Here WF is the weather factor (wind, air density, soil wetness, snow cover), EF the erodible fraction of the soil, SCF its crust factor, K′ its roughness (ridges) and COG the crop and cover factor. Then:
+Here WF is the weather factor (wind, air density, soil wetness, snow cover), EF the erodible fraction of the soil, SCF its crust factor, K′ its roughness (ridges), and COG the crop and cover factor. Then:
 
 ![latex: Q_{\max} = 109.8\\,x, \qquad s = 150.71\\,x^{-0.3711}](file:info/eq-rweq-qmax.png)
 
@@ -1751,7 +1751,7 @@ Here Qmax is the most soil the wind can carry, in kg per meter of width, and `s`
 
 ![latex: Q(d) = Q_{\max}\left(1 - e^{-(d/s)^{2}}\right)](file:info/eq-rweq-q.png)
 
-The model then carries the soil from patch to patch along the wind. Over bare ground the wind picks soil up until it is full; where it reaches grass, wheat or shelter it can carry less and lays the rest down. So a plowed field loses soil and the grass downwind of it gains it, and a field that gains soil has its wheat buried (`drift`). Carrying the soil from patch to patch is this model's own extension of RWEQ, which is published for one field of uniform ground.
+The model then carries the soil from patch to patch along the wind. Over bare ground the wind picks soil up until it is full; where it reaches grass, wheat, or shelter it can carry less and lays the rest down. So a plowed field loses soil and the grass downwind of it gains it, and a field that gains soil has its wheat buried (`drift`). Carrying the soil from patch to patch is this model's own extension of RWEQ, which is published for one field of uniform ground.
 
 - Each month the ordinary wind blows on the days without a dust storm, with the month's spread of speeds and directions.
 
@@ -1846,11 +1846,11 @@ The model reads its data at setup from the files in `dustbowl-data`, by their pa
 
 With `rain-source` at "recorded (data)" (the default), each month's rain is the period's recorded rain (the mean of the stations' monthly totals) and its heat the recorded mean daily maximum temperature. With "normal with drought (sliders)", and after the period, each month gets its 1900-1929 normal rain, reduced by `drought-severity` and varied at random by `rain-variability`, and its normal heat.
 
-With `wind-source` at "recorded (data)" (the default), each month's windiness is its measured mean wind speed against the year's mean: the month itself in the 2013-22 period, and otherwise Dodge City's 2013-2022 mean for that calendar month, since no wind speeds were recorded here before. With "seasonal sliders", `storm-chance-winter`, `storm-chance-spring`, `storm-chance-summer` and `storm-chance-fall` set each season's windiness instead. The windiness spreads the year's dust storm days over its months and scales the month's wind.
+With `wind-source` at "recorded (data)" (the default), each month's windiness is its measured mean wind speed against the year's mean: the month itself in the 2013-22 period, and otherwise Dodge City's 2013-2022 mean for that calendar month, since no wind speeds were recorded here before. With "seasonal sliders", `storm-chance-winter`, `storm-chance-spring`, `storm-chance-summer`, and `storm-chance-fall` set each season's windiness instead. The windiness spreads the year's dust storm days over its months and scales the month's wind.
 
 ### Wheat
 
-Winter wheat is sown in September, greens over the winter, ripens to amber by June and is harvested in July. A field's harvest follows its topsoil and its spring (March to June) moisture, and a field buried by drifting soil gives less.
+Winter wheat is sown in September, greens over the winter, ripens to amber by June, and is harvested in July. A field's harvest follows its topsoil and its spring (March to June) moisture, and a field buried by drifting soil gives less.
 
 ### Money
 
@@ -1917,7 +1917,7 @@ Reading the table: `prospect-theory` had the fewest departures (2.9) and the lea
 
 The weather is nearly the same in every paradigm (the mean dust storm days at month 120 run from 462 to 475, the mean topsoil from 0.976 to 0.981), but not identical: a family's choice draws random numbers, so the same seed gives slightly different weather in different paradigms.
 
-**Against the county's records.** The census gives Morton County's farms and cropland at 1930, 1935 and 1940, and its population at 1930 and 1940. Month 0 of a run is January 1930, month 60 is December 1934 (set against the 1935 census, whose land use is that of 1934) and month 120 is December 1939 (set against 1940). As the **Homesteads** plot does, the comparison is in ratios to the start, not in counts: the families remaining over the 79 at the start against the county's farms over those of 1930, and the field patches (the plowed patches) over those at the start against the county's cropland. Cropland here is cropland harvested, crop failure and idle or fallow land added, because a plowed patch is plowed whether or not a crop is harvested from it; cropland harvested alone fell to 0.54 of the 1929 figure in 1934 and 0.59 in 1939. The region is the Kansas counties in the file around Morton: Stanton and Stevens, which border it, and Grant, Haskell, Seward, Hamilton and Kearny; its ratio is the mean of the seven counties' ratios, with their range. The table gives the mean of each paradigm's 30 runs.
+**Against the county's records.** The census gives Morton County's farms and cropland at 1930, 1935, and 1940, and its population at 1930 and 1940. Month 0 of a run is January 1930, month 60 is December 1934 (set against the 1935 census, whose land use is that of 1934), and month 120 is December 1939 (set against 1940). As the **Homesteads** plot does, the comparison is in ratios to the start, not in counts: the families remaining over the 79 at the start against the county's farms over those of 1930, and the field patches (the plowed patches) over those at the start against the county's cropland. Cropland here is cropland harvested, crop failure, and idle or fallow land added, because a plowed patch is plowed whether or not a crop is harvested from it; cropland harvested alone fell to 0.54 of the 1929 figure in 1934 and 0.59 in 1939. The region is the Kansas counties in the file around Morton: Stanton and Stevens, which border it, and Grant, Haskell, Seward, Hamilton, and Kearny; its ratio is the mean of the seven counties' ratios, with their range. The table gives the mean of each paradigm's 30 runs.
 
 <table>
 <tr><th style="background-color:#e8e8e8;color:#111111"></th><th style="background-color:#e8e8e8;color:#111111">Families, month 60 (1935)</th><th style="background-color:#e8e8e8;color:#111111">Families, month 120 (1940)</th><th style="background-color:#e8e8e8;color:#111111">Field patches, month 60</th><th style="background-color:#e8e8e8;color:#111111">Field patches, month 120</th></tr>
@@ -1932,7 +1932,7 @@ The weather is nearly the same in every paradigm (the mean dust storm days at mo
 <tr><td style="background-color:#ffffff;color:#111111">planned-behavior</td><td style="background-color:#ffffff;color:#111111;text-align:right">0.95</td><td style="background-color:#ffffff;color:#111111;text-align:right">0.92</td><td style="background-color:#ffffff;color:#111111;text-align:right">1.22</td><td style="background-color:#ffffff;color:#111111;text-align:right">0.97</td></tr>
 </table>
 
-![Two line charts over the years 1930 to 1940, one line for each of the seven behavior paradigms with a light band for the spread of the 30 seeds. Top: families remaining over the 79 at the start, falling slowly; black markers show the farms' 1.21 in 1935 and 0.85 in 1940, Morton County's population ratio of 0.53 in 1940 and the neighboring counties' mean of 0.73 with their range. Bottom: field patches over the number at the start, with markers for the census cropland ratios 1.36 and 1.54 (filled) and for cropland harvested alone, 0.54 and 0.59 (hollow).](file:info/paradigms-vs-record.png)
+![Two line charts over the years 1930 to 1940, one line for each of the seven behavior paradigms with a light band for the spread of the 30 seeds. Top: families remaining over the 79 at the start, falling slowly; black markers show the farms' 1.21 in 1935 and 0.85 in 1940, Morton County's population ratio of 0.53 in 1940, and the neighboring counties' mean of 0.73 with their range. Bottom: field patches over the number at the start, with markers for the census cropland ratios 1.36 and 1.54 (filled) and for cropland harvested alone, 0.54 and 0.59 (hollow).](file:info/paradigms-vs-record.png)
 
 *Each paradigm's families and field patches over the 120 months, as ratios to month 0 (January 1930), from the 30 seeds of the experiment (1001 to 1030, default settings). The line is the mean of the seeds and the band runs from their 10th to their 90th percentile. The black markers are the census records: diamonds at the 1935 and 1940 censuses (month 60 and month 120) for farms (top) and for cropland harvested plus crop failure plus idle or fallow land (bottom, filled; cropland harvested alone is hollow); the black square is Morton County's population in 1940 over 1930, and the gray point with its bar is the mean and range of the seven neighboring counties. Drawn from the saved runs with matplotlib.*
 
@@ -1942,7 +1942,7 @@ The weather is nearly the same in every paradigm (the mean dust storm days at mo
 
 In the pictures, every paradigm's families fall step by step through the decade, none of them rising to the farms' 1935 marker, and at 1940 the lines run from below to above the farms' marker with none as low as Morton County's population; the field patches rise or fall by paradigm, with some above the cropland markers at 1940 and some below, and all above the markers for cropland harvested alone.
 
-At month 120 the paradigms' families lie between 0.79 (`satisficing`) and 0.96 (`prospect-theory`) of the start, nearest the farms' 0.85 for `random-utility`, and all above the population's 0.53 for Morton County. At month 60 every paradigm is below 1, since the model's families can only leave, where the county's farms rose to 1.21. For field patches, `prospect-theory` is nearest the record at month 60 and `q-learning` at month 120; `consumat` is above it at month 120 and `prospect-theory` far below. No paradigm is nearest on every measure. The notebook gives the standard deviations and the gap between model and record for each paradigm, with its 95 percent interval over the seeds. The paradigms were not calibrated to these records, the census gives farms and cropland at three dates and population at two, and population counts every resident, not only farm families; a ratio that matches the record's is not evidence that a paradigm describes real families.
+At month 120 the paradigms' families lie between 0.79 (`satisficing`) and 0.96 (`prospect-theory`) of the start, nearest the farms' 0.85 for `random-utility`, and all above the population's 0.53 for Morton County. At month 60 every paradigm is below 1, since the model's families can only leave, where the county's farms rose to 1.21. For field patches, `prospect-theory` is nearest the record at month 60 and `q-learning` at month 120; `consumat` is above it at month 120 and `prospect-theory` far below. No paradigm is nearest on every measure. The notebook gives the standard deviations and the gap between model and record for each paradigm, with its 95 percent interval over the seeds. The paradigms were not calibrated to these records; the census gives farms and cropland at three dates and population at two, and population counts every resident, not only farm families; a ratio that matches the record's is not evidence that a paradigm describes real families.
 
 What this does not say: these are the model's results under its default settings only, at month 120 only. The paradigms were not calibrated to Morton County's records, and nothing here is a claim about what real families did.
 
@@ -2010,7 +2010,7 @@ The model's README gives a run of the 1930s with soil conservation and shelterbe
 
 # Morton County background
 
-The Dirty Thirties are the years when drought, dust storms and the Depression together drove farm families off the High Plains. This part of the Info tells how Morton County, Kansas, came to that decade, and what came after. Each section ends with a line on what the model takes from it.
+The Dirty Thirties are the years when drought, dust storms, and the Depression together drove farm families off the High Plains. This part of the Info tells how Morton County, Kansas, came to that decade, and what came after. Each section ends with a line on what the model takes from it.
 
 ![Dust storm, 1936](file:info/dust-storm-1936-windmill.png "video:info/dust-storm-1936.mp4")
 
@@ -2040,8 +2040,8 @@ planted in 1929, and farmers in the southwestern counties "particularly contribu
 (Morton is one of the 25 counties of the survey he draws on); farms there averaged 283 acres by 1930 across Kansas, and the farm tractors and combines
 that made it possible grew from 286 tractors in 1915 to 9,727 in 1930 in the survey area [15, pp. 72-73].
 
-The county's own counts show the boom: 304 people in 1900, 1,333 in 1910, 3,177 in 1920 and 4,092 in
-1930 [4]. Morton's own farm numbers, land in farms and farm values for 1930, 1935 and 1940 are in the
+The county's own counts show the boom: 304 people in 1900, 1,333 in 1910, 3,177 in 1920, and 4,092 in
+1930 [4]. Morton's own farm numbers, land in farms, and farm values for 1930, 1935, and 1940 are in the
 Censuses of Agriculture; the model's `data/morton-county-census.csv` was read by hand from the 1935 and
 1940 volumes' county tables (its dictionary gives the pages). The NASS archive page for the 1935 Kansas
 volume lists six county tables (farms, land use, crops, farm size) [16].
@@ -2056,7 +2056,7 @@ remember, and four dry years left loose topsoil exposed to the wind [3].
 
 On Black Sunday, April 14,
 1935, a front with winds of about 60 miles per hour lifted topsoil into dust clouds hundreds of feet
-high, and transport, schools, mills and hospitals stopped [3]. A Kansas Historical Society archivist
+high, and transport, schools, mills, and hospitals stopped [3]. A Kansas Historical Society archivist
 writes that twenty deaths in Kansas were attributed to dust pneumonia and suffocation [5]. A National
 Register nomination, citing Worster, says the most severe erosion in Morton County came between 1935
 and 1938 [2].
@@ -2068,7 +2068,7 @@ erosion in the early 1930s [15, pp. 74-75]; the model's soil-erodibility layer (
 counterpart of that judgment.
 
 **In the model:** monthly rain and heat from the weather stations; dust-storm days from the three-year
-rain shortfall; Black Sunday is not a scripted event, the model has no single day.
+rain shortfall; Black Sunday is not a scripted event; the model has no single day.
 
 ## Elkhart and Rolla
 
@@ -2120,7 +2120,7 @@ departures are compared with the census change in relative terms, not as totals.
 
   The ERS history
   gives the same Act's May 12, 1933 approval and the 1936 Act's purpose [13]. These are the numbers behind
-  the model's `reduction-payment-rate` (30), `reduction-sign-up-share` (54) and `required-cut` (20).
+  the model's `reduction-payment-rate` (30), `reduction-sign-up-share` (54), and `required-cut` (20).
 
 - **Listing and shelterbelts.** The model includes a payment for listing (plowing furrows to hold the soil) and the shelterbelts of the Prairie States
   Forestry Project; the sources for both are under Credits.
@@ -2142,7 +2142,7 @@ grass". That would need the parcel boundaries checked against the Forest Service
 ## Recovery since
 
 Kansas Historical Society: with effort and favorable weather the land recovered and Kansas again
-became a major producer of food [3]. The Grassland is now managed by the Forest Service for wildlife, water conservation, livestock grazing, recreation and
+became a major producer of food [3]. The Grassland is now managed by the Forest Service for wildlife, water conservation, livestock grazing, recreation, and
 mineral production [19]. Natural gas was found in the county in the 1950s [1].
 Later farming change: large-scale irrigation from the High Plains aquifer [20] began in the 1950s, and by 1994 the
 Kansas Geological Survey found wells in parts of Grant and Morton counties down an average of 150 feet [23]. The Conservation Reserve Program, created by the Food Security Act of 1985 and
@@ -2153,7 +2153,7 @@ enrollment is not sourced.
 
 Black Sunday as an event; people moving to other places and where they went (McLeman and others
 review the evidence [14]); the Resettlement Administration's and Land Utilization Program's buying;
-the Santa Fe Trail and the Ogallala; towns, schools and railroads; cattle; the farms' real owners
+the Santa Fe Trail and the Ogallala; towns, schools, and railroads; cattle; the farms' real owners
 and borders (starting farms are drawn to fit the census); and every personal story.
 
 # How to cite
