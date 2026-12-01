@@ -71,8 +71,6 @@ Settings to try first:
 
 - `how-families-decide`: utility, satisficing, prospect theory, Q-learning, imitation of neighbors, the consumat approach or planned behavior.
 
-`dust-bowl-in-3d.lgw` is a walkthrough for the Logos app.
-
 ![The land at month 0 (January 1930), month 60 (December 1934) and month 120 (December 1939), drawn as a 3D view colored by land use.](info/dust-bowl-3d-over-time.png)
 
 *The land at month 0 (January 1930), month 60 (December 1934) and month 120 (December 1939): random-seed 1935, every other setting at its default, 3D view colored by land use. Rendered by Logos modeling software.*
