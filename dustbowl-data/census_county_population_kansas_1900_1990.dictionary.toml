@@ -4,6 +4,10 @@ url = "https://web.archive.org/web/20110513234351id_/http://www.census.gov/popul
 retrieved = "2026-10-28"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "fips"
 type = "string"

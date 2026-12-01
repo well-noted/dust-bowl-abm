@@ -6,6 +6,10 @@ format = "csv"
 
 license = "not stated by the source"
 error = "Not stated by the source."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "observation_date"
 type = "date"

@@ -4,6 +4,10 @@ url = "https://www.federalreserve.gov/pubs/feds/2013/201333/table_data.html http
 retrieved = "2026-10-29"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

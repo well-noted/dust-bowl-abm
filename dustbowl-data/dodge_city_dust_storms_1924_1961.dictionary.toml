@@ -4,6 +4,10 @@ url = "https://infosys.ars.usda.gov/WindErosion/publications/Andrew_pdf/793.pdf"
 retrieved = "2026-10-28"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

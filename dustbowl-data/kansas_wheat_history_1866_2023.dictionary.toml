@@ -4,6 +4,10 @@ url = "https://www.nass.usda.gov/Statistics_by_State/Kansas/Publications/Coopera
 retrieved = "2026-10-28"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

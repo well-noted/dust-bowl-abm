@@ -6,6 +6,10 @@ format = "csv"
 
 license = "not stated by the source"
 error = "Parsed from the Census Bureau's text file into one row per county; the counties add up to the state total for every census year. Error of the census counts: not stated by the source."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "fips"
 type = "string"

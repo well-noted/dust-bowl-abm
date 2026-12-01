@@ -6,6 +6,10 @@ format = "csv"
 
 license = "Public domain (a work of the U.S. government); NOAA asks to be cited"
 error = "Derived (sums or means) from the daily record by the recipe named in this dictionary; error of the daily values: not stated by the source. Months with fewer than 25 recorded values are left empty where the description says so."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

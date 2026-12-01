@@ -6,6 +6,10 @@ format = "csv"
 
 license = "not stated by the source"
 error = "Not stated by the source for the published figures. 1920-1932 is interpolated between three documented points (no yearly series was found) and held at 6.1% from 1928 to 1933; 1933-1942 weights the private lenders equally because their shares of Kansas's debt were not found; the 1920s and 1930s rates are United States averages on debt outstanding, the 2013-22 rates Kansas's on new loans (see the description)."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

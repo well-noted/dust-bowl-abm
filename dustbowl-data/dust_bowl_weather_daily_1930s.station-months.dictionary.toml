@@ -4,6 +4,10 @@ source = "Derived by Logos from dustbowl-data/dust_bowl_weather_daily_1930s.csv.
 retrieved = "2026-10-27"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

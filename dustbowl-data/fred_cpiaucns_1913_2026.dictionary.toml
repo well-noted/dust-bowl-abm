@@ -4,6 +4,10 @@ url = "https://fred.stlouisfed.org/series/CPIAUCNS"
 retrieved = "2026-10-28"
 format = "csv"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "observation_date"
 type = "date"

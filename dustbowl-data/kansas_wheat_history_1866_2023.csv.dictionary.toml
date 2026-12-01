@@ -6,6 +6,10 @@ format = "csv"
 
 license = "not stated by the source"
 error = "Taken from the publication's annual table, which has a text layer; every row was checked: production equals acres harvested times yield, and farm value equals price times production, within 3%. The 2023 crop has no price or value yet. Error of the source figures: not stated by the source."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"
