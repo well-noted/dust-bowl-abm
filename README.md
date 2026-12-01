@@ -2,7 +2,7 @@
 
 **Wheat farm families on the High Plains in the 1930s: drought, dust storms, debt and the New Deal programs, on a real 12-mile square of Morton County, in the southwest corner of Kansas.**
 
-Version v1.0.0 · GPL v3 or later · Thomas Tuoti
+Version v1.0.1 · GPL v3 or later · Thomas Tuoti
 
 <table>
 <tr>
@@ -102,7 +102,7 @@ The files in `data/` are the work of U.S. government agencies and in the public 
 ## Cite this model
 
 ```
-Tuoti, T. (2026). Dust Bowl on a Real Place: Morton County, Kansas (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/dust-bowl-abm.
+Tuoti, T. (2026). Dust Bowl on a Real Place: Morton County, Kansas (version 1.0.1) [NetLogo model]. GitHub: https://github.com/well-noted/dust-bowl-abm.
 ```
 
 ## License

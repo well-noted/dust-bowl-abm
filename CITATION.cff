@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this model, please cite it as below."
 type: software
 title: "Dust Bowl on a real place: Morton County, Kansas"
-version: "1.0.0"
+version: "1.0.1"
 authors:
   - family-names: "Tuoti"
     given-names: "Thomas"

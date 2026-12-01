@@ -607,7 +607,7 @@ and borders (starting farms are drawn to fit the census); and every personal sto
 
 # How to cite
 
-Tuoti, T. (2026). *Dust Bowl on a Real Place: Morton County, Kansas* (version 1.0.0) [NetLogo model]. GitHub: https://github.com/well-noted/dust-bowl-abm.
+Tuoti, T. (2026). *Dust Bowl on a Real Place: Morton County, Kansas* (version 1.0.1) [NetLogo model]. GitHub: https://github.com/well-noted/dust-bowl-abm.
 
 # Credits and references
 
