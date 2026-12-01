@@ -5,6 +5,10 @@ retrieved = "2026-11-11"
 format = "csv"
 license = "Public domain (works of the U.S. Geological Survey, the USDA Natural Resources Conservation Service and the Bureau of Land Management)"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [derived]
 by = "crates/logos-geo/examples/dustbowl_morton.rs"
 rows = 2304

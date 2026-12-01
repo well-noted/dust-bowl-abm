@@ -8,6 +8,15 @@ The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the 
 
 One tick is a month. One patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side.
 
+<table>
+<tr>
+<td align="center" valign="top"><img src="file:info/dust-storm-run.gif" width="384" alt="The Morton County window in NetLogo from October 1935 to April 1936: brown clouds of soil blow across the map in each month's dust storms."><br><b>Rendered by NetLogo 7.0.4</b></td>
+<td align="center" valign="top"><img src="file:info/dust-storm-run-streaks.gif" width="384" alt="The same run: the wind's streaks show over the fields during the dust storms."><br><b>Rendered by Logos modeling software</b></td>
+</tr>
+</table>
+
+*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*
+
 ## How to use it
 
 1. Press `setup`. The county's land and soils are read, and 79 farm families (the white houses) claim and plow their first quarter sections.
@@ -606,19 +615,19 @@ Tuoti, T. (2026). *Dust Bowl on a Real Place: Morton County, Kansas* (version 1.
 
 **The wind's equations**
 
-Fryrear, D.W., C.L. Chen and C. Lester (2001). Revised Wind Erosion Equation. *Annals of Arid Zone* 40(3): 265-279.
+- Fryrear, D.W., C.L. Chen and C. Lester (2001). Revised Wind Erosion Equation. *Annals of Arid Zone* 40(3): 265-279.
 
-Fryrear, D.W., A. Saleh, J.D. Bilbro, H.M. Schomberg, J.E. Stout and T.M. Zobeck (1998). *Revised Wind Erosion Equation (RWEQ).* Technical Bulletin No. 1, USDA Agricultural Research Service.
+- Fryrear, D.W., A. Saleh, J.D. Bilbro, H.M. Schomberg, J.E. Stout and T.M. Zobeck (1998). *Revised Wind Erosion Equation (RWEQ).* Technical Bulletin No. 1, USDA Agricultural Research Service.
 
 **How fast soil dries**
 
-Jarrah, M., S. Mayel, J. Tatarko, R. Funk and K. Kuka (2020). A review of wind erosion models: data requirements, processes, and validity. *Catena* 187: 104388. doi:10.1016/j.catena.2019.104388 (its equation 12).
+- Jarrah, M., S. Mayel, J. Tatarko, R. Funk and K. Kuka (2020). A review of wind erosion models: data requirements, processes, and validity. *Catena* 187: 104388. doi:10.1016/j.catena.2019.104388 (its equation 12).
 
-Samani, Z.A., and M. Pessarakli (1986). Estimating potential crop evapotranspiration with minimum data in Arizona. *Transactions of the ASAE* 29(2): 522-524, March-April 1986 (a technical note).
+- Samani, Z.A., and M. Pessarakli (1986). Estimating potential crop evapotranspiration with minimum data in Arizona. *Transactions of the ASAE* 29(2): 522-524, March-April 1986 (a technical note).
 
-Shahidian, S., R. Serralheiro, J. Serrano, J. Teixeira, N. Haie and F. Santos (2012). Hargreaves and other reduced-set methods for calculating evapotranspiration. In *Evapotranspiration: Remote Sensing and Modeling*, InTech (its equation 5).
+- Shahidian, S., R. Serralheiro, J. Serrano, J. Teixeira, N. Haie and F. Santos (2012). Hargreaves and other reduced-set methods for calculating evapotranspiration. In *Evapotranspiration: Remote Sensing and Modeling*, InTech (its equation 5).
 
-McElroy, C. (2025). Weather Information for Garden City, 2024. *Kansas Agricultural Experiment Station Research Reports* 11(4). doi:10.4148/2378-5977.8710 (its Table 1: pan evaporation, 1991-2020 averages).
+- McElroy, C. (2025). Weather Information for Garden City, 2024. *Kansas Agricultural Experiment Station Research Reports* 11(4). doi:10.4148/2378-5977.8710 (its Table 1: pan evaporation, 1991-2020 averages).
 
 **Literature behind the model's rules**
 

@@ -4,8 +4,7 @@ county's old seat), and the three reporters they use: `land-kind`, a number for 
 
 NetLogo reads the lines as comments and the reporters change no number, so a model with and without them gives the same results
 (crates/logos-cli/tests/hints_are_comments.rs holds the shipped model to that). `add` puts them into a model's text (the sister's code
-or the whole model file); tools/build_native.py applies it to both halves of the shipped model, and tests/test_dual.py applies it to the
-sister model before comparing, so the two halves stay the sister's code and these words.
+or the whole model file).
 """
 
 OVERLAY_LINE = "; @logos:overlay dust vector wind-x wind-y max=2 speed=9 particles=1.5 color=#c8a165 show=dust-wind?\n"

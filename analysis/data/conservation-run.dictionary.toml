@@ -5,3 +5,7 @@ source = "Made by running the model in NetLogo 7.0.4, random-seed 1935, soil-con
 license = "GPL-3.0-or-later (model output, Copyright 2026 Thomas Tuoti); the input data are public domain"
 made_by = "the landscape export of the model, as recorded in recording.json"
 error = "None: saved model output, not measured or digitized. The same seed gives the same numbers on every run."
+
+[sensitivity]
+class = "public"
+indigenous = false

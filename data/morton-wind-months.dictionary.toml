@@ -7,6 +7,10 @@ license = "Public domain (a work of the U.S. government); NOAA asks to be cited"
 license_url = "https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly"
 
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "month"
 type = "integer"

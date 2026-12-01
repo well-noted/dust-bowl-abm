@@ -6,6 +6,10 @@ format = "csv"
 license = "Public domain (publications of the U.S. Bureau of the Census)"
 
 error = "Transcribed by hand from the scanned county tables and checked against the scans and against each other: each 1930 and 1935 figure reads the same in the 1935 and 1940 volumes, and the computed averages and totals match the printed ones (see the description). No other error stated by the source."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

@@ -1,15 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <model version="NetLogo 7.0.4" snapToGrid="true">
-  <code><![CDATA[__includes [ "behavior.nls" "real-place-native.nls" ]
-; --- @logos:native landscape ---
-; sha256 250ec42e4b6a476418cce32875966b746353f54917647b2f31f00a0548568a5e
-;
-; ; This is the model for a native engine: the place and the wind's erosion are taken
-; ; through the landscape extension (landscape:load-world, landscape:apply-layer,
-; ; landscape:series, landscape:wind-step). Dust-Bowl-real-place.nlogox is the same model in
-; ; plain NetLogo. Made by tools/build_native.py, which lists every difference.
-; --- @logos:plain ---
-; --- @logos:end ---
+  <code><![CDATA[__includes [ "behavior.nls" "wind-erosion-exp.nls" "real-place-native.nls" ]
 
 ; Dust Bowl on a real place: Morton County, Kansas. Thomas Tuoti's Dust Bowl homesteading model,
 ; placed on real land by examples/dustbowl-real-place/tools/build_model.py, which lists every change.
@@ -71,12 +62,7 @@
 ; @logos:view3d-reference "The same ten years with soil conservation" reference/conservation soil-conservation?=true shelterbelts?=true end-with-period?=true steps:120 seed:1935
 ; @logos:view3d-count "farm families still on the land" "count homesteads" "initial-number-homesteads"
 
-; --- @logos:native landscape ---
-; sha256 0f201e18c3424f1d91e4b5ac01a7fd4d00bafd683aecfd0dd8ae771742e2d1d1
-; extensions [ csv landscape ]
-; --- @logos:plain ---
 extensions [ csv ]
-; --- @logos:end ---
 
 breed [ homesteads homestead ]
 breed [ dust-clouds dust-cloud ]  ; soil in the air on a day of dust storm, blowing downwind
@@ -129,22 +115,7 @@ patches-own [
   top-soil sub-soil ; sand, silt, clay, organic matter and calcium carbonate (%) of the surface horizon and the next
   soil-mass         ; what a topsoil of 1 weighs, kg/m2
   ; The wind's work (wind-erosion in real-place.nls):
-  soil-ef soil-scf  ; the soil's erodible fraction and crust factor this month (RWEQ)
-  wind-qmax wind-s  ; the most soil the wind can carry over the patch (kg/m) and how fast it fills (m)
-  wind-avail        ; the topsoil the patch can still lose in this spell of wind, kg/m2
   wind-loss wind-deposit wind-dust  ; what the wind took, laid down and lifted as dust since the last settling, kg/m2
-; --- @logos:native landscape ---
-; sha256 fee1af88f748fdc9fcf85a07aec823f4f30d100580a57e38911fd7f661699311
-;   ; What landscape:wind-step reads and writes for a spell of wind:
-;   w-sand w-silt w-clay w-om w-caco3  ; the soil at the surface now, percent (soil-now)
-;   w-ridge                            ; the height of what is left of the listed ridges, cm
-;   w-shelter                          ; how much a shelterbelt cuts the wind over the patch (shelter, a reporter), 0 to 1
-;   w-loss w-deposit w-dust            ; what the spell took, laid down and lifted as dust, kg/m2
-;   ; For the views (nothing in the model reads them):
-;   soil-taken soil-laid               ; what the wind has taken from the patch and laid on it since setup, kg/m2
-; --- @logos:plain ---
-  w-loss w-deposit w-dust           ; what one spell took, laid down and lifted as dust, kg/m2 (added to the three above when it ends)
-; --- @logos:end ---
   house-left        ; the year a family left its house on this patch (0: none); for the view only
 ]
 
@@ -623,12 +594,7 @@ to ordinary-wind  ; observer procedure
   ; The month's wind on its days without a dust storm, with the calendar month's spread of
   ; speeds and directions at this place (the wind data). The dust it lifts leaves as haze.
   let m month - 1
-; --- @logos:native landscape ---
-; sha256 d8045e5629b1dee34c22fd79e926be9ad64579708fa86a1d5235ac34b78af602
-;   wind-erosion (30 - min (list 30 dust-days-this-month)) month-wind-speed wind-bins (item m wind-shapes) (item m wind-roses)
-; --- @logos:plain ---
   wind-erosion (30 - min (list 30 dust-days-this-month)) month-wind-speed (landscape-wind-bins wind-bins (item m wind-shapes)) (item m wind-roses)
-; --- @logos:end ---
   settle-wind
   set soil-carried-off soil-carried-off + sum [ wind-dust ] of patches
   ask patches [ set wind-dust 0 ]
@@ -703,12 +669,7 @@ to dust-storms [ days ]  ; observer procedure
   ; the rest is carried along the ground and laid down where the wind slows, by the same
   ; equation as the ordinary wind's.
   set storm-from ifelse-value wind-source = "recorded (data)" [ rose-heading item (month - 1) wind-roses ] [ wind-from ]
-; --- @logos:native landscape ---
-; sha256 e418b9391bc5c580f0ba12bc844934bb0349600642fe4e4dbd69f9457184e3a2
-;   wind-erosion days (storm-wind-factor * month-wind-speed) 1 2 (landscape:wind-rose-from (list storm-from))
-; --- @logos:plain ---
   wind-erosion days (storm-wind-factor * month-wind-speed) [ 1 ] (landscape-wind-rose-from (list storm-from))
-; --- @logos:end ---
   settle-wind
   ask patches [
     set lost wind-dust
@@ -1598,6 +1559,15 @@ The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the 
 
 One tick is a month. One patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side.
 
+<table>
+<tr>
+<td align="center" valign="top"><img src="file:info/dust-storm-run.gif" width="384" alt="The Morton County window in NetLogo from October 1935 to April 1936: brown clouds of soil blow across the map in each month's dust storms."><br><b>Rendered by NetLogo 7.0.4</b></td>
+<td align="center" valign="top"><img src="file:info/dust-storm-run-streaks.gif" width="384" alt="The same run: the wind's streaks show over the fields during the dust storms."><br><b>Rendered by Logos modeling software</b></td>
+</tr>
+</table>
+
+*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*
+
 ## How to use it
 
 1. Press `setup`. The county's land and soils are read, and 79 farm families (the white houses) claim and plow their first quarter sections.
@@ -2196,19 +2166,19 @@ Tuoti, T. (2026). *Dust Bowl on a Real Place: Morton County, Kansas* (version 1.
 
 **The wind's equations**
 
-Fryrear, D.W., C.L. Chen and C. Lester (2001). Revised Wind Erosion Equation. *Annals of Arid Zone* 40(3): 265-279.
+- Fryrear, D.W., C.L. Chen and C. Lester (2001). Revised Wind Erosion Equation. *Annals of Arid Zone* 40(3): 265-279.
 
-Fryrear, D.W., A. Saleh, J.D. Bilbro, H.M. Schomberg, J.E. Stout and T.M. Zobeck (1998). *Revised Wind Erosion Equation (RWEQ).* Technical Bulletin No. 1, USDA Agricultural Research Service.
+- Fryrear, D.W., A. Saleh, J.D. Bilbro, H.M. Schomberg, J.E. Stout and T.M. Zobeck (1998). *Revised Wind Erosion Equation (RWEQ).* Technical Bulletin No. 1, USDA Agricultural Research Service.
 
 **How fast soil dries**
 
-Jarrah, M., S. Mayel, J. Tatarko, R. Funk and K. Kuka (2020). A review of wind erosion models: data requirements, processes, and validity. *Catena* 187: 104388. doi:10.1016/j.catena.2019.104388 (its equation 12).
+- Jarrah, M., S. Mayel, J. Tatarko, R. Funk and K. Kuka (2020). A review of wind erosion models: data requirements, processes, and validity. *Catena* 187: 104388. doi:10.1016/j.catena.2019.104388 (its equation 12).
 
-Samani, Z.A., and M. Pessarakli (1986). Estimating potential crop evapotranspiration with minimum data in Arizona. *Transactions of the ASAE* 29(2): 522-524, March-April 1986 (a technical note).
+- Samani, Z.A., and M. Pessarakli (1986). Estimating potential crop evapotranspiration with minimum data in Arizona. *Transactions of the ASAE* 29(2): 522-524, March-April 1986 (a technical note).
 
-Shahidian, S., R. Serralheiro, J. Serrano, J. Teixeira, N. Haie and F. Santos (2012). Hargreaves and other reduced-set methods for calculating evapotranspiration. In *Evapotranspiration: Remote Sensing and Modeling*, InTech (its equation 5).
+- Shahidian, S., R. Serralheiro, J. Serrano, J. Teixeira, N. Haie and F. Santos (2012). Hargreaves and other reduced-set methods for calculating evapotranspiration. In *Evapotranspiration: Remote Sensing and Modeling*, InTech (its equation 5).
 
-McElroy, C. (2025). Weather Information for Garden City, 2024. *Kansas Agricultural Experiment Station Research Reports* 11(4). doi:10.4148/2378-5977.8710 (its Table 1: pan evaporation, 1991-2020 averages).
+- McElroy, C. (2025). Weather Information for Garden City, 2024. *Kansas Agricultural Experiment Station Research Reports* 11(4). doi:10.4148/2378-5977.8710 (its Table 1: pan evaporation, 1991-2020 averages).
 
 **Literature behind the model's rules**
 

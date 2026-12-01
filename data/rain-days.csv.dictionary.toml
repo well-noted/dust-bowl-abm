@@ -6,6 +6,10 @@ format = "csv"
 license = "Public domain (a work of the U.S. government); NOAA asks to be cited"
 
 error = "Error of the daily record: not stated by the source. A month counts with at least 25 days recorded, and its count and rain are scaled to a month of 30 days (see the description)."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [derived]
 by = "crates/logos-geo/examples/dustbowl_morton.rs"
 rows = 407

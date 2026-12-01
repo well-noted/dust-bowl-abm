@@ -8,6 +8,10 @@ license_url = "https://www.ncei.noaa.gov/products/global-historical-climatology-
 
 
 error = "Error of the wind values: not stated by the source. Not a record of this place: it is Dodge City's wind of 2017, about 175 km from the Morton County window (see the transfer block)."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "month"
 type = "integer"

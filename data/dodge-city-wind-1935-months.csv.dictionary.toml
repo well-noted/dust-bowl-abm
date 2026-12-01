@@ -8,6 +8,10 @@ license_url = "https://www.ncei.noaa.gov/products/global-historical-climatology-
 
 
 error = "Error of the wind values: not stated by the source. The 1935 record has about four observations a day, not one an hour; the observations column gives how many clock hours each month has."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "month"
 type = "integer"

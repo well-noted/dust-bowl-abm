@@ -5,6 +5,10 @@ retrieved = "2026-11-11"
 format = "csv"
 license = "Public domain (a work of the U.S. government); NOAA asks to be cited"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [derived]
 by = "crates/logos-geo/examples/dustbowl_morton.rs"
 rows = 407

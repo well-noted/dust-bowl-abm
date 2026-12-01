@@ -5,6 +5,10 @@ format = "csv"
 license = "GPL-3.0-or-later (model output, Copyright 2026 Thomas Tuoti)"
 
 error = "sampling: 30 matched seeds per paradigm; the native engine gave the same numbers as NetLogo 7.0.4 on seeds 1001-1003"
+[sensitivity]
+class = "public"
+indigenous = false
+
 [columns]
 "paradigm" = "the behavior paradigm the families used (how-families-decide): random-utility, satisficing, prospect-theory, q-learning, cultural-imitation, consumat or planned-behavior"
 "replicate" = "the replicate number, 1 to 30; the seed is 1000 plus this number"

@@ -5,3 +5,7 @@ source = "Made by running Dust-Bowl-real-place-native.nlogox (the file the examp
 license = "GPL-3.0-or-later (model output, Copyright 2026 Thomas Tuoti); the input data are public domain"
 made_by = "analysis/tools/record_netlogo_run.py: the AppOpen arguments it prints, run through _coord/tools/offdesk/app_open_offdesk.py on a hidden desktop. The same file in headless BehaviorSpace (random-seed 1935 setup, 120 steps) gave the same departures by year, and the same file at seed 11 gave 11 families left and 482 storm days, the saved runs' values (d5-per-seed.csv, base, seed 11)."
 error = "None: saved model output, not measured or digitized. The same seed gives the same numbers on every run."
+
+[sensitivity]
+class = "public"
+indigenous = false

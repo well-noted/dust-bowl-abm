@@ -5,6 +5,10 @@ source = "Public Land Survey System data of the Bureau of Land Management (provi
 license = "Public domain (works of the Bureau of Land Management and the USDA Natural Resources Conservation Service)"
 made_by = "the model's data tools"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "pxcor, pycor"
 type = "integer"

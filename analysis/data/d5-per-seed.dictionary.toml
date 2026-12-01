@@ -4,6 +4,10 @@ retrieved = "2026-11-15"
 format = "csv"
 license = "Made by this repository's own runs of Thomas Tuoti's Dust Bowl model on Morton County (examples/dustbowl-real-place, held back from the public tree); same terms as the model."
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [columns]
 variant = "the D5 setting from the new defaults: base, storm-1.5, storm-2.5, drying-printed (soil drying 0.00162), 2017 (Dodge City's wind of 2017), dust-10, 1920s, conservation (tools/d5_netlogo.py's names)"
 seed = "the random seed: random-seed SEED, then setup, then 120 go"

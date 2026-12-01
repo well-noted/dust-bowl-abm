@@ -5,6 +5,10 @@ retrieved = "2026-11-11"
 format = "csv"
 license = "Public domain (publications of the U.S. Bureau of the Census)"
 
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "year"
 type = "integer"

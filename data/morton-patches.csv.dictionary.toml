@@ -6,6 +6,10 @@ format = "csv"
 license = "Public domain (works of the U.S. Geological Survey, the USDA Natural Resources Conservation Service and the Bureau of Land Management)"
 
 error = "The Public Land Survey System layer is provided as is by the Bureau of Land Management, which says it might contain errors or omissions; it is not a legal survey. Elevation and soil error: not stated by the source. Where the soil survey gives a horizon no value, the file writes 20 cm of depth, 1.4 g/cm3, an available water capacity of 0.15, or 0 percent (see the description)."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [derived]
 by = "crates/logos-geo/examples/dustbowl_morton.rs"
 rows = 2304

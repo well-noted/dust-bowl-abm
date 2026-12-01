@@ -6,6 +6,10 @@ license = "Public domain (works of the Bureau of Land Management and the USDA Na
 made_by = "the model's data tools"
 
 error = "Public Land Survey System data of the Bureau of Land Management, provided as is, which says it might contain errors or omissions; not a legal survey. Soil error: not stated by the source."
+[sensitivity]
+class = "public"
+indigenous = false
+
 [[column]]
 name = "pxcor, pycor"
 type = "integer"

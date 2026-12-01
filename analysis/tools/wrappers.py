@@ -1,5 +1,5 @@
-"""The two wrappers that keep the dual Dust Bowl model's random stream where the sister model's
-setup leaves it, in both of its halves (build_native.py, tests/test_dual.py).
+"""The two wrappers that kept the Dust Bowl model's random stream where the sister model's
+setup leaves it (history: the tools that used them, build_native.py and tests/test_dual.py, are retired).
 
 `ask patches` shuffles the patches and so draws random numbers. The native engine's calls draw
 none, and the plain model's wind code draws its own, different number. So that the native half
