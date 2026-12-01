@@ -1,6 +1,6 @@
 # Dust Bowl on a real place: Morton County, Kansas
 
-**Wheat farm families on the High Plains in the 1930s: drought, dust storms, debt and the New Deal programs, on a real 12-mile square of Morton County, in the southwest corner of Kansas.**
+**Wheat farm families on the High Plains in the 1930s: drought, dust storms, debt, and the New Deal programs, on a real 12-mile square of Morton County, in the southwest corner of Kansas.**
 
 Version v1.0.1 · GPL v3 or later · Thomas Tuoti
 
@@ -15,13 +15,13 @@ Version v1.0.1 · GPL v3 or later · Thomas Tuoti
 
 ## What it is
 
-The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the Dust Bowl. The model asks what the wind took from the plowed land of the High Plains in those years, where it went, and how that, with drought, wheat prices, debt and the New Deal programs, drove families to hold on, plow more, conserve or leave.
+The 1930s on the Plains are remembered as the Dirty Thirties, the decade of the Dust Bowl. The model asks what the wind took from the plowed land of the High Plains in those years, where it went, and how that -- with drought, wheat prices, debt, and the New Deal programs -- drove families to hold on, plow more, conserve, or leave.
 
 [![A windmill in blowing dust, a frame from the 1936 film Dust Storm. Click to open the video.](info/dust-storm-1936-windmill.png)](info/dust-storm-1936.mp4)
 
 *The real thing, for comparison: [Dust Storm (1936)](info/dust-storm-1936.mp4), 2 minutes 22 seconds, 9.3 MB, in this folder's `info/`. It is an excerpt from The Plow That Broke the Plains, directed by Pare Lorentz; Internet Archive item [CEP526](https://archive.org/details/CEP526), public domain according to the archive's metadata. GitHub shows the link, not a player: click the picture to open the video. The Info tab in the Logos app plays it; NetLogo's shows a frame.*
 
-The land, its soils and the farms' numbers come from the records. The wind takes soil from the plowed fields and lays it down downwind, and families that can no longer carry their debt leave. One tick is a month, and one patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side. The Info tab says what is real, what is drawn and what is assumed.
+The land, its soils, and the farms' numbers come from the records. The wind takes soil from the plowed fields and lays it down downwind, and families that can no longer carry their debt leave. One tick is a month; one patch is a quarter of a quarter section of the Public Land Survey: 40 acres, a quarter of a mile on a side. The Info tab says what is real, what is drawn, and what is assumed.
 
 ![One month, step by step: the model's go procedure drawn as a flowchart from its code.](info/dust-bowl-one-month-flowchart.png)
 
@@ -31,7 +31,7 @@ The land, its soils and the farms' numbers come from the records. The wind takes
 
 The Info reports one run in detail (the section "What was found"):
 
-- In one run (`random-seed 1935`, every setting at its default), nine families left: three in 1934, one in 1935, three in 1937 and two in 1938.
+- In one run (`random-seed 1935`, every setting at its default), nine families left: three in 1934, one in 1935, three in 1937, and two in 1938.
 
 - With soil conservation and shelterbelts on, the same seed leaves 70 of the 79 families farming at month 120, as it does with them off.
 
@@ -57,9 +57,9 @@ Open the file, press `setup` (the county's land and soils are read and 79 farm f
 
 ![The Morton County window over ten years: six frames, month 0 to month 120, from a run of this model. Native grass is green, plowed wheat gold, fields going back to grass pale green, abandoned bare soil dark gray, and the patches where a family that left had its house near black.](info/ten-years.gif)
 
-*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96 and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
+*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96, and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
 
-The model reads its data from `data/` (the place, the wind and the rain) and `dustbowl-data/` (weather by month, wheat prices and yields, interest rates, the Dodge City dust log and the Kansas census), relative to the model file. Keep those folders beside it.
+The model reads its data from `data/` (the place, the wind, and the rain) and `dustbowl-data/` (weather by month, wheat prices and yields, interest rates, the Dodge City dust log, and the Kansas census), relative to the model file. Keep those folders beside it.
 
 Settings to try first:
 
@@ -69,11 +69,11 @@ Settings to try first:
 
 - `storm-wind-factor`: set it to 1.5, then to 2.5. Nothing in the record says how hard the storms blew; this is the setting that moves the result most.
 
-- `how-families-decide`: utility, satisficing, prospect theory, Q-learning, imitation of neighbors, the consumat approach or planned behavior.
+- `how-families-decide`: utility, satisficing, prospect theory, Q-learning, imitation of neighbors, the consumat approach, or planned behavior.
 
-![The land at month 0 (January 1930), month 60 (December 1934) and month 120 (December 1939), drawn as a 3D view colored by land use.](info/dust-bowl-3d-over-time.png)
+![The land at month 0 (January 1930), month 60 (December 1934), and month 120 (December 1939), drawn as a 3D view colored by land use.](info/dust-bowl-3d-over-time.png)
 
-*The land at month 0 (January 1930), month 60 (December 1934) and month 120 (December 1939): random-seed 1935, every other setting at its default, 3D view colored by land use. Rendered by Logos modeling software.*
+*The land at month 0 (January 1930), month 60 (December 1934), and month 120 (December 1939): random-seed 1935, every other setting at its default, 3D view colored by land use. Rendered by Logos modeling software.*
 
 ![A month with dust storms (December 1934, 8 days; the amber haze is on) beside a month without (August 1931).](info/dust-bowl-3d-storm-haze.png)
 
@@ -85,7 +85,7 @@ Settings to try first:
 
 ## Data and credits
 
-Each file in `data/` and `dustbowl-data/` has a `.dictionary.toml` beside it with its source, the day it was fetched and its license. The data keep their own terms.
+Each file in `data/` and `dustbowl-data/` has a `.dictionary.toml` beside it with its source, the day it was fetched, and its license. The data keep their own terms.
 
 | Data | Source |
 |---|---|
@@ -95,7 +95,7 @@ Each file in `data/` and `dustbowl-data/` has a `.dictionary.toml` beside it wit
 | Wind | NOAA National Centers for Environmental Information, Global Historical Climatology Network hourly |
 | Rain | NOAA, Global Historical Climatology Network - Daily |
 | Farms | U.S. Bureau of the Census, Census of Agriculture, 1935 and 1940 |
-| Weather, wheat, dust storms, population, prices, interest rates | `dustbowl-data/`: NOAA GHCN-Daily (Menne et al. 2012, doi:10.7289/V5D21VHZ), USDA NASS *Kansas Wheat History*, Chepil, Siddoway and Armbrust (1963), Forstall (1995), BLS CPI via FRED, Federal Reserve and Kansas City Fed farm mortgage series |
+| Weather, wheat, dust storms, population, prices, interest rates | `dustbowl-data/`: NOAA GHCN-Daily (Menne et al. 2012, doi:10.7289/V5D21VHZ), USDA NASS *Kansas Wheat History*, Chepil, Siddoway, and Armbrust (1963), Forstall (1995), BLS CPI via FRED, Federal Reserve and Kansas City Fed farm mortgage series |
 
 The files in `data/` are the work of U.S. government agencies and in the public domain. The full list, with addresses and retrieval dates, is in the Info under "Credits and references". The two stills from the 1936 film *Dust Storm* (Internet Archive item CEP526) in `info/` are in the public domain, as that item's metadata states. Built with NetLogo (Wilensky, 1999).
 
@@ -107,7 +107,7 @@ Tuoti, T. (2026). Dust Bowl on a Real Place: Morton County, Kansas (version 1.0.
 
 ## License
 
-Copyright 2026 Thomas Tuoti. The model (its code, its Info tab, its notes, its pictures and its documentation) is free software under the GNU General Public License, version 3 or (at your option) any later version; see `LICENSE`. The data files keep their own terms, listed in the Info under Data.
+Copyright 2026 Thomas Tuoti. The model (its code, its Info tab, its notes, its pictures, and its documentation) is free software under the GNU General Public License, version 3 or (at your option) any later version; see `LICENSE`. The data files keep their own terms, listed in the Info under Data.
 
 ## Contact and issues
 
