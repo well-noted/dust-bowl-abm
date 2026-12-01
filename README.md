@@ -4,9 +4,14 @@
 
 Version v1.0.0 · GPL v3 or later · Thomas Tuoti
 
-![The Morton County window over ten years: six frames, month 0 to month 120, from a run of this model. Native grass is green, plowed wheat gold, fields going back to grass pale green, abandoned bare soil dark gray, and the patches where a family that left had its house near black.](info/ten-years.gif)
+<table>
+<tr>
+<td align="center" valign="top"><img src="info/dust-storm-run.gif" width="384" alt="The Morton County window in NetLogo from October 1935 to April 1936: brown clouds of soil blow across the map in each month's dust storms."><br><b>Rendered by NetLogo 7.0.4</b></td>
+<td align="center" valign="top"><img src="info/dust-storm-run-streaks.gif" width="384" alt="The same run: the wind's streaks show over the fields during the dust storms."><br><b>Rendered by Logos modeling software</b></td>
+</tr>
+</table>
 
-*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96 and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
+*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*
 
 ![The map at the start and at the end of one run: 79 white houses at month 0; at month 120 the houses of the families that left are gone, their land dark gray and their house sites near black.](info/families-leave.png)
 
@@ -52,14 +57,9 @@ The Info reports one run in detail (the section "What was found"):
 
 *Each paradigm's families and field patches over the 120 months, as ratios to month 0 (January 1930), from the 30 seeds of the experiment (1001 to 1030, default settings). The line is the mean of the seeds and the band runs from their 10th to their 90th percentile. The black markers are the census records: diamonds at the 1935 and 1940 censuses (month 60 and month 120) for farms (top) and for cropland harvested plus crop failure plus idle or fallow land (bottom, filled; cropland harvested alone is hollow); the black square is Morton County's population in 1940 over 1930, and the gray point with its bar is the mean and range of the seven neighboring counties. Drawn from the saved runs with matplotlib.*
 
-<table>
-<tr>
-<td align="center" valign="top"><img src="info/dust-storm-run.gif" width="384" alt="The Morton County window in NetLogo from October 1935 to April 1936: brown clouds of soil blow across the map in each month's dust storms."><br><b>Rendered by NetLogo 7.0.4</b></td>
-<td align="center" valign="top"><img src="info/dust-storm-run-streaks.gif" width="384" alt="The same run: the wind's streaks show over the fields during the dust storms."><br><b>Rendered by Logos modeling software</b></td>
-</tr>
-</table>
+![The Morton County window over ten years: six frames, month 0 to month 120, from a run of this model. Native grass is green, plowed wheat gold, fields going back to grass pale green, abandoned bare soil dark gray, and the patches where a family that left had its house near black.](info/ten-years.gif)
 
-*The same run twice, October 1935 to April 1936: `random-seed 1935`, every other setting at its default, `show-wind?` on. On the left, rendered by NetLogo 7.0.4 (57 frames; the month and its number of dust storm days are written under each frame; April 1936 has 15), where the dust is drawn as translucent brown clouds that blow across the view while a storm lasts. On the right (44 frames), the wind's streaks show over the fields. The two programs draw the view differently; what the model computes is the same. The NetLogo frames were drawn by a copy of the model with one extra line that saves each frame; nothing in the model's behavior is changed.*
+*Ten model years, drawn with matplotlib from the land grids of one run of this model in NetLogo 7.0.4, headless: `random-seed 1935`, every setting at its default (`wind-record` "Dodge City 1935", `soil-drying-formula` "ten times faster (0.0162)", `end-with-period?` on), `show-wind?` off (it only draws), `soil-conservation?` and `shelterbelts?` off, 120 months. Each frame is the land use at that month (0, 24, 48, 72, 96 and 120), in the classes of the 3D view; the hills are shaded from the USGS elevation.*
 
 ## Run it
 
