@@ -1,11 +1,11 @@
-"""Turns the output of one NetLogo run (app_open_offdesk.py / AppOpen) into the run record in data/.
+"""Turns the output of one NetLogo run (run in the NetLogo desktop app) into the run record in data/.
 
 The run (NetLogo 7.0.4, the model Dust-Bowl-real-place-native.nlogox, every setting at its default
-except as named) is made with these AppOpen arguments, which `python tools/record_netlogo_run.py args`
+except as named) is made with these arguments, which `python tools/record_netlogo_run.py args`
 prints as JSON (add 'set soil-conservation? true' and 'set shelterbelts? true' before
 'random-seed 1935' for the conservation run):
 
-    python offdesk/app_open_offdesk.py --checkout <checkout> --model examples/dustbowl-real-place/Dust-Bowl-real-place-native.nlogox -- <args>
+    Open Dust-Bowl-real-place-native.nlogox in the NetLogo desktop app, run the arguments in order, and save the output.
 
 Then `python tools/record_netlogo_run.py parse NETLOGO-OUTPUT.txt OUT-FOLDER` writes steps.json (the
 format of data/conservation-run/steps.json, plus the families that left and the dust days this year)
